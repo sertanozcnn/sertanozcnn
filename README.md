@@ -25,8 +25,8 @@ I connect applications, data and business workflows through **REST APIs, third-p
 <br />
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/layers-mobile.svg" />
-  <img src="assets/layers.svg" width="100%" alt="Frontend: Next.js, React, React Native, TypeScript and Tailwind CSS. Backend: Node.js, NestJS, REST API, PostgreSQL and Docker. ERP: Odoo, Python, QWeb, custom modules and integrations." />
+  <source media="(max-width: 600px)" srcset="assets/expertise-mobile.svg" />
+  <img src="assets/expertise.svg" width="100%" alt="Frontend: Next.js, React, React Native, TypeScript, JavaScript, Tailwind CSS and responsive UI. Backend: Node.js, NestJS, Express.js, Python, Java, REST API, PostgreSQL, MySQL and Prisma. ERP: Odoo 18, Python, QWeb, custom modules, integrations, automation and XML." />
 </picture>
 
 <h2><img src="assets/section-toolbox.svg" width="480" alt="My toolbox" /></h2>

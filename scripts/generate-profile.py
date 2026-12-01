@@ -99,16 +99,21 @@ for mobile in (False, True):
     svg('hero-mobile.svg' if mobile else 'hero.svg',w,h,'Sertan Özcan — full-stack developer based in Türkiye',body)
 
 for mobile in (False, True):
-    w,h = (480,468) if mobile else (960,260)
+    w,h = (480,520) if mobile else (960,280)
     body = f'<ellipse cx="0" cy="{h*.4}" rx="{w*.85}" ry="{h*1.3}" fill="url(#cool)"/>'
     body += text(32,44,'ONE PRODUCT. EVERY LAYER.',12,'lilac',500,'class="mono"')
-    rows = [('01','Frontend','Next.js · React · React Native','TypeScript · Tailwind CSS','amber'),('02','Backend','Node.js · NestJS · REST API','PostgreSQL · Docker','blue'),('03','ERP','Odoo · Python · QWeb','Custom modules · Integrations','green')]
-    for i,(n,title,a,b,c) in enumerate(rows):
-        x,y = (32,94+i*130) if mobile else (32+i*310,105)
+    rows = [
+        ('01','Frontend',['Next.js · React · React Native','TypeScript · JavaScript','Tailwind CSS · Responsive UI'],'amber'),
+        ('02','Backend',['Node.js · NestJS · Express.js','Python · Java · REST API','PostgreSQL · MySQL · Prisma'],'blue'),
+        ('03','ERP',['Odoo 18 · Python · QWeb','Custom modules · Integrations','Automation · XML'],'green'),
+    ]
+    for i,(n,title,lines,c) in enumerate(rows):
+        x,y = (32,94+i*145) if mobile else (32+i*310,105)
         body += text(x,y,n,12,c,500,'class="mono"')
         body += text(x+38,y+2,title,25,'text',600)
-        body += text(x,y+39,a,16,'muted') + text(x,y+67,b,16,'muted')
-    svg('layers-mobile.svg' if mobile else 'layers.svg',w,h,'Frontend, backend and ERP integrations',body)
+        for j,line in enumerate(lines):
+            body += text(x,y+39+j*28,line,16,'muted')
+    svg('expertise-mobile.svg' if mobile else 'expertise.svg',w,h,'Frontend, backend and ERP skills',body)
 svg('closing.svg',960,120,'Let’s build something that works beautifully.',f'<ellipse cx="800" cy="80" rx="500" ry="260" fill="url(#warm)"/>'+text(40,54,'Thoughtful interfaces.',28,'text',500)+text(40,89,'Dependable systems.',23,'amber',400)+'<path d="M735 84 C785 84 785 37 842 37 H902 M888 23 L902 37 L888 51" fill="none" stroke="url(#thread)" stroke-width="2"/>')
 # Social link artwork: 24px icon grid, self-contained image links in README.
 for name,label,accent in [('portfolio','Portfolio','amber'),('linkedin','LinkedIn','blue'),('github','GitHub','lilac'),('mail','Email','green')]:

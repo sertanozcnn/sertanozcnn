@@ -64,3 +64,7 @@ The introduction is now titled “Software, connected.” and mentions AI-assist
 ## About me and corrected skill grouping
 
 The introduction heading is now simply “About me”. Section SVGs use the semantic `section-*` filenames so the old cached `heading-intro.svg` is no longer requested. These headings have only a faint left-to-right gradient wash, no stroke, accent bar or visible frame. The skill panel also starts its gradient on the left and no longer has vertical dividers. Its bold headings are Frontend, Backend and ERP: React Native is in Frontend, Docker is grouped with backend delivery, and ERP contains Odoo, Python, QWeb, custom modules and integrations. Desktop preview and Markdown render were checked.
+
+## Explicit One product skill card update
+
+The skill card itself now lists three rows per category: Frontend (Next.js, React, React Native, TypeScript, JavaScript, Tailwind CSS, responsive UI), Backend (Node.js, NestJS, Express.js, Python, Java, REST API, PostgreSQL, MySQL, Prisma), ERP (Odoo 18, Python, QWeb, custom modules, integrations, automation, XML). Docker is absent from this card. `expertise.svg` and `expertise-mobile.svg` replace the old `layers` paths to avoid requesting cached old artwork. Both desktop/mobile SVG compositions were visually checked and label assertions passed.
