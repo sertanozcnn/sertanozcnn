@@ -38,3 +38,5 @@ The portfolio link now uses the same 210×64 SVG canvas and 180px README display
 ## Repository section removed
 
 At the owner’s request, Selected repositories was removed entirely from README. The four unused project SVGs and their generation code were also removed. The top GitHub link still opens the repository list. Earlier layout-validation notes describe the previous design.
+
+An extra HTML line break separates the hero from the top social links, providing more breathing room without changing link sizes.

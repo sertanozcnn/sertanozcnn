@@ -3,6 +3,8 @@
   <img src="assets/hero.svg" width="100%" alt="Sertan Özcan — full-stack developer. Mobile apps, web experiences and solid backends. Portfolio: sertanozcan.dev." />
 </picture>
 
+<br />
+
 <p align="center">
   <a href="https://sertanozcan.dev"><img src="assets/link-portfolio.svg" width="180" alt="Portfolio — sertanozcan.dev" /></a>
   <a href="https://www.linkedin.com/in/sertanozcnn"><img src="assets/link-linkedin.svg" width="180" alt="Connect on LinkedIn" /></a>
