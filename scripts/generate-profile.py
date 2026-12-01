@@ -100,17 +100,15 @@ for mobile in (False, True):
 
 for mobile in (False, True):
     w,h = (480,468) if mobile else (960,260)
-    body = f'<ellipse cx="{w}" cy="0" rx="440" ry="290" fill="url(#cool)"/>'
+    body = f'<ellipse cx="0" cy="{h*.4}" rx="{w*.85}" ry="{h*1.3}" fill="url(#cool)"/>'
     body += text(32,44,'ONE PRODUCT. EVERY LAYER.',12,'lilac',500,'class="mono"')
-    rows = [('01','Web','Next.js · React · TypeScript','CMS · Responsive interfaces','amber'),('02','Backend','Node.js · NestJS · Python','REST API · PostgreSQL','blue'),('03','ERP','Odoo · QWeb · Integrations','Automation · Docker','green')]
+    rows = [('01','Frontend','Next.js · React · React Native','TypeScript · Tailwind CSS','amber'),('02','Backend','Node.js · NestJS · REST API','PostgreSQL · Docker','blue'),('03','ERP','Odoo · Python · QWeb','Custom modules · Integrations','green')]
     for i,(n,title,a,b,c) in enumerate(rows):
         x,y = (32,94+i*130) if mobile else (32+i*310,105)
         body += text(x,y,n,12,c,500,'class="mono"')
         body += text(x+38,y+2,title,25,'text',600)
         body += text(x,y+39,a,16,'muted') + text(x,y+67,b,16,'muted')
-        if i<2:
-            body += f'<path d="M32 {y+95} H448" stroke="{COLORS["line"]}"/>' if mobile else f'<path d="M{x+287} 84 V212" stroke="{COLORS["line"]}"/>'
-    svg('layers-mobile.svg' if mobile else 'layers.svg',w,h,'Web applications, backend services and ERP integrations',body)
+    svg('layers-mobile.svg' if mobile else 'layers.svg',w,h,'Frontend, backend and ERP integrations',body)
 svg('closing.svg',960,120,'Let’s build something that works beautifully.',f'<ellipse cx="800" cy="80" rx="500" ry="260" fill="url(#warm)"/>'+text(40,54,'Thoughtful interfaces.',28,'text',500)+text(40,89,'Dependable systems.',23,'amber',400)+'<path d="M735 84 C785 84 785 37 842 37 H902 M888 23 L902 37 L888 51" fill="none" stroke="url(#thread)" stroke-width="2"/>')
 # Social link artwork: 24px icon grid, self-contained image links in README.
 for name,label,accent in [('portfolio','Portfolio','amber'),('linkedin','LinkedIn','blue'),('github','GitHub','lilac'),('mail','Email','green')]:
@@ -132,8 +130,8 @@ for mobile in (False,True):
         body+=f'<rect x="{x+16}" y="{y}" width="62" height="62" rx="17" fill="{COLORS["text"]}"/>'+icon(name,x+29,y+13,36)+text(x+47,y+86,label,13,'muted',500,'text-anchor="middle"')
     svg('toolbox-mobile.svg' if mobile else 'toolbox.svg',w,h,'Technology toolbox for web, backend and ERP development',body)
 
-# Compact transparent headings: Schibsted 600, tight tracking, no frame or accent bar.
-for name,label in [('intro','Software, connected.'),('toolbox','My toolbox'),('activity','On GitHub'),('contributions','Contributions, with a twist')]:
-    body=text(0,29,label,24 if name=='contributions' else 27,'text',600,'letter-spacing="-1"')
-    svg(f'heading-{name}.svg',360,40,label,body,framed=False)
+# Borderless section titles with a faint left-to-right color wash.
+for name,label,color in [('about','About me','amber'),('toolbox','My toolbox','blue'),('activity','On GitHub','lilac'),('contributions','Contributions, with a twist','green')]:
+    body=f'<defs><linearGradient id="wash"><stop stop-color="{COLORS[color]}" stop-opacity=".10"/><stop offset=".8" stop-color="{COLORS[color]}" stop-opacity="0"/></linearGradient></defs><rect width="480" height="48" fill="url(#wash)"/>'+text(14,32,label,24,'text',600,'letter-spacing="-.7"')
+    svg(f'section-{name}.svg',480,48,label,body,framed=False)
 print('Generated 15 profile SVG assets.')
