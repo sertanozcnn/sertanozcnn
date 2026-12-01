@@ -27,23 +27,6 @@ I care about how those layers connect: clear interfaces, maintainable architectu
   <img src="assets/layers.svg" width="100%" alt="Mobile: React Native, Expo, NativeWind, EAS Build. Web: React, Next.js, TypeScript, Tailwind CSS, WordPress. Backend: NestJS, Spring Boot, Prisma, PostgreSQL, Docker." />
 </picture>
 
-## Selected repositories
-
-Different layers, different tools. A selection of my public work:
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/sertanozcnn/candidate-application-process-analysis"><img src="assets/project-capa.svg" width="100%" alt="Candidate Application Process Analysis — Go. Open repository." /></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/sertanozcnn/Notes-App-Advanced-Kotlin"><img src="assets/project-notes.svg" width="100%" alt="Android Notes — Kotlin. Open repository." /></a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/sertanozcnn/instagram-feed-wordpress-plugin"><img src="assets/project-instagram.svg" width="100%" alt="Instagram Feed — WordPress and Elementor plugin. Open repository." /></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/sertanozcnn/nestjs-docker"><img src="assets/project-nestjs.svg" width="100%" alt="NestJS and Docker — TypeScript backend repository. Open repository." /></a></td>
-  </tr>
-</table>
-
-[Explore all repositories ↗](https://github.com/sertanozcnn?tab=repositories)
-
 ## My toolbox
 
 <picture>

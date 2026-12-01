@@ -128,8 +128,4 @@ for mobile in (False,True):
         body+=f'<rect x="{x+16}" y="{y}" width="62" height="62" rx="17" fill="{COLORS["text"]}"/>'+icon(name,x+29,y+13,36)+text(x+47,y+86,label,13,'muted',500,'text-anchor="middle"')
     svg('toolbox-mobile.svg' if mobile else 'toolbox.svg',w,h,'Technology toolbox including Python, React, TypeScript, Kotlin and Docker',body)
 
-projects=[('capa','Candidate analysis','Application process analysis','Go','go','blue'),('notes','Android notes','Native notes application','Kotlin','kotlin','lilac'),('instagram','Instagram feed','WordPress & Elementor plugin','PHP · WordPress','wordpress','amber'),('nestjs','NestJS + Docker','Backend development repository','TypeScript · Docker','nestjs','green')]
-for name,title,description,stack,brand,accent in projects:
-    body=f'<ellipse cx="420" cy="10" rx="260" ry="190" fill="url(#cool)"/><rect x="26" y="24" width="48" height="48" rx="13" fill="{COLORS["text"]}"/>'+icon(brand,36,34,28)+text(26,108,title,28,'text',500)+text(26,143,stack,20,accent,500)+f'<path d="M386 54l18-18m-15 0h15v15" fill="none" stroke="{COLORS[accent]}" stroke-width="2"/>'
-    svg(f'project-{name}.svg',440,170,title+' — '+description,body)
-print('Generated 15 profile SVG assets.')
+print('Generated 11 profile SVG assets.')

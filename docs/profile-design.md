@@ -1,12 +1,12 @@
 # Profile design
 
-Original charcoal, amber and lavender artwork gives the profile an editorial product-engineering direction. The reference inspired self-contained SVG artwork, not copied compositions. The owner’s name, real GitHub avatar and portfolio address lead the profile; native text provides the biography and public project destinations.
+Original charcoal, amber and lavender artwork gives the profile an editorial product-engineering direction. The reference inspired self-contained SVG artwork, not copied compositions. The owner’s name, real GitHub avatar and portfolio address lead the profile; native text provides the biography and portfolio destination.
 
 ## Visual system
 
 - Original hero with moving UI tiles, React/Python/TypeScript badges, a flowing thread and a breathing light line. Premium easing: cubic-bezier(.4,0,.2,1), 7/9/12-second loops. Body copy remains static.
 - Responsive hero, product-layer panel, 16-logo toolbox and public statistics have separate mobile compositions at 600px.
-- Portfolio, LinkedIn, GitHub and Email share one row of equally sized icon links; the destination is sertanozcan.dev. Social links appear once at the top. Four compact public project cards use an explicit two-column HTML table so GitHub does not wrap them into a long single-column list; each has a technology mark and accessible link name.
+- Portfolio, LinkedIn, GitHub and Email share one row of equally sized icon links; the destination is sertanozcan.dev. Social links appear once at the top.
 - `assets/avatar.png` is the owner’s actual GitHub profile mark. The portfolio exposes a default Vite favicon, so that unrelated icon was not reused.
 - Icon source, original grid rules and license are documented in [assets/icons/README.md](../assets/icons/README.md). Devicon marks are embedded locally; external runtime icon services are unnecessary.
 - No invented metrics, proficiency percentages, endorsements or private repository links.
@@ -17,7 +17,7 @@ Original charcoal, amber and lavender artwork gives the profile an editorial pro
 
 ## Generation and daily activity
 
-- `python3 scripts/generate-profile.py` reproduces 15 committed original SVG assets from source and local brand marks.
+- `python3 scripts/generate-profile.py` reproduces 11 committed original SVG assets from source and local brand marks.
 - `python3 scripts/generate-activity.py` reads the public GitHub REST user/repository endpoints and creates desktop/mobile statistics in `dist/`. Counts are public repositories, followers and stars on owned non-fork repositories; UTC update timestamp is displayed. No token, private contribution claims or visitor tracking.
 - `python3 scripts/create-static-snake.py` derives static light/dark variants from the upstream generated files in `dist/`.
 - `.github/workflows/snake.yml` runs daily, manually or when generation scripts/workflow change. It generates the snake, static alternatives and statistics, then publishes all six files to the existing `output` branch. Failed generation leaves the previously published output intact.
@@ -34,3 +34,7 @@ The owner corrected the canonical portfolio address to `https://sertanozcan.dev`
 This update passed GitHub Markdown rendering, SVG XML parsing, domain replacement and duplicate-social-link checks. Browser preview showed two equal project columns without overflow in regular and narrow (reported 520px) layouts.
 
 The portfolio link now uses the same 210×64 SVG canvas and 180px README display width as the other social links. The oversized standalone band was removed at the owner’s request.
+
+## Repository section removed
+
+At the owner’s request, Selected repositories was removed entirely from README. The four unused project SVGs and their generation code were also removed. The top GitHub link still opens the repository list. Earlier layout-validation notes describe the previous design.
