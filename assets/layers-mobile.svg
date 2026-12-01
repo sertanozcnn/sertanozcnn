@@ -11,10 +11,12 @@
   text { font-family: 'Schibsted Grotesk', 'Segoe UI', Arial, sans-serif; }
   .mono { font-family: 'SFMono-Regular', Consolas, monospace; letter-spacing: 2px; }
   .float { animation: drift 12s cubic-bezier(.4,0,.2,1) infinite; }
-  .signal { stroke-dasharray: 8 800; animation: signal 4.8s cubic-bezier(.4,0,.2,1) 1; }
+  .signal { stroke-dasharray: 12 800; animation: signal 7s cubic-bezier(.4,0,.2,1) infinite; }
+  .breathe { animation: breathe 9s ease-in-out infinite; }
+  @keyframes breathe { 0%,100% { opacity: .45; transform: translateX(0); } 50% { opacity: .85; transform: translateX(16px); } }
   @keyframes drift { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
   @keyframes signal { from { stroke-dashoffset: 800; } to { stroke-dashoffset: 0; } }
-  @media (prefers-reduced-motion: reduce) { .float, .signal { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .float, .signal, .breathe { animation: none; } }
 </style>
 <g clip-path="url(#frame)">
 <rect width="480" height="468" fill="#11141b"/>

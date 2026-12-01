@@ -1,33 +1,28 @@
 # Profile design
 
-The profile uses original editorial artwork: warm amber, lavender and pale blue over charcoal, with the work moving from mobile to web to backend. The reference profile informed the use of local SVG assets; its artwork and layout were not copied. Existing profile copy is the source for skills and contact details. Selected repositories are public; private Ehliyet repositories are omitted because visitors cannot open them.
+Original charcoal, amber and lavender artwork gives the profile an editorial product-engineering direction. The reference inspired self-contained SVG artwork, not copied compositions. The owner’s name, real GitHub avatar and portfolio address lead the profile; native text provides the biography and public project destinations.
 
-## Design verification
+## Visual system
 
-- Macrostructure: editorial introduction → product layers → public work → toolbox → contact.
-- Vibe: editorial / product engineering; visual density 4/10.
-- Motion: premium, cubic-bezier(.4,0,.2,1); one small 12-second float and one finite signal in the hero. Body copy stays static.
-- Hero: two headline lines; separate mobile artwork at 600px prevents tiny desktop text.
-- Bento density: not applicable; no card grid.
-- Labels: descriptive; no decorative section numbers.
-- Links: native GitHub anchors retain keyboard focus and platform contrast. No simulated buttons or interaction states inside SVG images.
-- Copy: no invented metrics, testimonials or project outcomes.
-- GSAP: not applicable; GitHub README does not run custom JavaScript.
-- Reduced motion: SVG CSS disables hero animation. The optional third-party contribution snake is collapsed by default; its upstream animation does not expose a reduced-motion control.
+- Original hero with moving UI tiles, React/Python/TypeScript badges, a flowing thread and a breathing light line. Premium easing: cubic-bezier(.4,0,.2,1), 7/9/12-second loops. Body copy remains static.
+- Responsive hero, product-layer panel, 16-logo toolbox and public statistics have separate mobile compositions at 600px.
+- Four SVG social links include Portfolio, LinkedIn, GitHub and Email; native anchors provide keyboard interaction. Four public project cards include technology marks and accessible names.
+- `assets/avatar.png` is the owner’s actual GitHub profile mark. The portfolio exposes a default Vite favicon, so that unrelated icon was not reused.
+- Icon source, original grid rules and license are documented in [assets/icons/README.md](../assets/icons/README.md). Devicon marks are embedded locally; external runtime icon services are unnecessary.
+- No invented metrics, proficiency percentages, endorsements or private repository links.
 
-## Maintenance
+## Motion and accessibility
 
-Run `python3 scripts/generate-profile.py` after editing artwork. The five committed SVGs have no external fonts, scripts, images or runtime service dependency. Schibsted Grotesk is preferred when installed; system fonts provide the fallback because GitHub image rendering cannot reliably load Google Fonts. CSS is embedded in the SVGs so GitHub can render self-contained images.
+`prefers-reduced-motion` disables all custom SVG movement. Contribution snake is visible by default, with static light/dark sources selected first for reduced motion. Static variants preserve upstream colors and disable all CSS/SMIL motion. Images have descriptive alternatives; core links remain native GitHub links. SVG image links cannot expose hover effects inside their image document, so they do not pretend to offer such behavior.
 
-README uses native text for biography, project links and toolbox. Each artwork image has a descriptive alternative. The optional snake uses the existing `output` branch and a single scheduled workflow. Statistics services and visitor tracking badges were removed.
+## Generation and daily activity
 
-This is a GitHub profile repository, not the Varpex Astro application. It has no npm build, routes, SDKs or deployment pipeline. The Varpex working tree is untouched.
+- `python3 scripts/generate-profile.py` reproduces 15 committed original SVG assets from source and local brand marks.
+- `python3 scripts/generate-activity.py` reads the public GitHub REST user/repository endpoints and creates desktop/mobile statistics in `dist/`. Counts are public repositories, followers and stars on owned non-fork repositories; UTC update timestamp is displayed. No token, private contribution claims or visitor tracking.
+- `python3 scripts/create-static-snake.py` derives static light/dark variants from the upstream generated files in `dist/`.
+- `.github/workflows/snake.yml` runs daily, manually or when generation scripts/workflow change. It generates the snake, static alternatives and statistics, then publishes all six files to the existing `output` branch. Failed generation leaves the previously published output intact.
+- `dist/` is ignored. No npm dependencies or SDKs were added. This profile repo has no Astro/npm build; Varpex files are untouched.
 
-## Validation performed
+## Validation
 
-- GitHub Markdown API rendered the README successfully.
-- Local browser preview inspected in wide and narrow layouts; mobile SVG sources selected correctly. A 390px override reported 520px, so a true 390px device was not verified.
-- Keyboard Tab moved from Portfolio to LinkedIn with a visible focus outline in the preview.
-- All five SVG files parsed as XML; generation reproduced identical bytes (15,530 bytes total).
-- Reduced-motion rules checked in source; runtime preference emulation was unavailable.
-- `git diff --check` passed. npm format/build checks do not apply to this repository.
+GitHub Markdown API render passed. Browser preview loaded all images with no horizontal overflow in regular and narrow layouts; mobile sources and two-column social links selected correctly. A 390px viewport request reports 520px in this browser, so true 390px device testing remains unverified. Wide layout and keyboard focus were checked during the original design; this pass inspected the new mobile and regular layouts. Browser computed styles confirm 7/9/12-second hero animations and `animation: none` for static contribution cells. OS reduced-motion emulation was unavailable; media rules and source ordering were inspected. XML parsing and deterministic generation are checked before commit. Live workflow and published assets are checked after push.

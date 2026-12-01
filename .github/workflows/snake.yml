@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Profile activity
 
 on:
   schedule:
@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - .github/workflows/snake.yml
+      - scripts/generate-activity.py
+      - scripts/create-static-snake.py
 
 permissions:
   contents: write
@@ -21,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Check out profile scripts
+        uses: actions/checkout@v4
       - name: Generate light and dark contribution artwork
         uses: Platane/snk/svg-only@v3
         with:
@@ -28,6 +32,10 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+      - name: Generate accessible static contribution artwork
+        run: python3 scripts/create-static-snake.py
+      - name: Generate public GitHub statistics
+        run: python3 scripts/generate-activity.py
       - name: Publish artwork to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

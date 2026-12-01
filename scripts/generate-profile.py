@@ -1,6 +1,8 @@
 """Generate the self-contained SVG artwork used by the GitHub profile."""
 from pathlib import Path
 from html import escape
+import re
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'assets'
@@ -8,6 +10,19 @@ COLORS = {'bg':'#11141b', 'panel':'#1b202a', 'line':'#343b48', 'text':'#f4f0e9',
 
 def text(x, y, value, size=20, color='text', weight=400, extra=''):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{COLORS[color]}" font-weight="{weight}" {extra}>{escape(value)}</text>'
+
+def icon(name, x, y, size=32):
+    source = ET.fromstring((ASSETS / 'icons' / f'{name}.svg').read_text())
+    source.set('x', str(x))
+    source.set('y', str(y))
+    source.set('width', str(size))
+    source.set('height', str(size))
+    source.set('aria-hidden', 'true')
+    data = ET.tostring(source, encoding='unicode')
+    # Isolate upstream gradient/clip identifiers when icons share a document.
+    for ident in re.findall(r' id="([^" ]+)"', data):
+        data = data.replace(f'id="{ident}"', f'id="{name}-{ident}"').replace(f'#{ident})', f'#{name}-{ident})').replace(f'href="#{ident}"', f'href="#{name}-{ident}"')
+    return data
 
 def svg(name, w, h, title, body):
     content = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">
@@ -23,10 +38,12 @@ def svg(name, w, h, title, body):
   text {{ font-family: 'Schibsted Grotesk', 'Segoe UI', Arial, sans-serif; }}
   .mono {{ font-family: 'SFMono-Regular', Consolas, monospace; letter-spacing: 2px; }}
   .float {{ animation: drift 12s cubic-bezier(.4,0,.2,1) infinite; }}
-  .signal {{ stroke-dasharray: 8 800; animation: signal 4.8s cubic-bezier(.4,0,.2,1) 1; }}
+  .signal {{ stroke-dasharray: 12 800; animation: signal 7s cubic-bezier(.4,0,.2,1) infinite; }}
+  .breathe {{ animation: breathe 9s ease-in-out infinite; }}
+  @keyframes breathe {{ 0%,100% {{ opacity: .45; transform: translateX(0); }} 50% {{ opacity: .85; transform: translateX(16px); }} }}
   @keyframes drift {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-7px); }} }}
   @keyframes signal {{ from {{ stroke-dashoffset: 800; }} to {{ stroke-dashoffset: 0; }} }}
-  @media (prefers-reduced-motion: reduce) {{ .float, .signal {{ animation: none; }} }}
+  @media (prefers-reduced-motion: reduce) {{ .float, .signal, .breathe {{ animation: none; }} }}
 </style>
 <g clip-path="url(#frame)">
 <rect width="{w}" height="{h}" fill="{COLORS['bg']}"/>
@@ -65,11 +82,16 @@ for mobile in (False, True):
     x = 32 if mobile else 52
     body = f'<ellipse cx="{w*.12}" cy="0" rx="400" ry="280" fill="url(#warm)"/><ellipse cx="{w}" cy="{h}" rx="460" ry="360" fill="url(#cool)"/>'
     body += text(x,47 if mobile else 51,'SERTAN ÖZCAN / DEVELOPER',12,'amber',500,'class="mono"')
-    body += text(x,109 if mobile else 132,'From interface',40 if mobile else 52,'text',600,'letter-spacing="-1.5"')
-    body += text(x,158 if mobile else 193,'to infrastructure.',40 if mobile else 52,'text',600,'letter-spacing="-1.5"')
+    body += text(x,109 if mobile else 132,'Sertan Özcan',43 if mobile else 58,'text',600,'letter-spacing="-1.5"')
+    body += text(x,158 if mobile else 193,'Full-stack developer.',35 if mobile else 43,'text',600,'letter-spacing="-1.5"')
     body += text(x,204 if mobile else 246,'Mobile apps. Web experiences. Solid backends.',16 if mobile else 18,'muted')
-    body += text(x,238 if mobile else 324,'BASED IN TÜRKİYE',11,'muted',500,'class="mono"')
+    body += text(x,238 if mobile else 324,'SERTANOZCAN.NET  /  TÜRKİYE',11,'muted',500,'class="mono"')
     body += illustration(88,274,.94) if mobile else illustration(619,70,.94)
+    body += '<g class="breathe"><path d="M-40 365 C220 240 320 500 620 350 S900 180 1050 320" fill="none" stroke="url(#thread)" stroke-width="2" opacity=".5"/></g>'
+    bx,by = (58,350) if mobile else (620,270)
+    for j,brand in enumerate(['react','python','typescript']):
+        xx,yy=bx+j*74,by+(j%2)*27
+        body += f'<g class="float"><rect x="{xx}" y="{yy}" width="49" height="49" rx="13" fill="{COLORS["text"]}"/>' + icon(brand,xx+10,yy+10,29) + '</g>'
     svg('hero-mobile.svg' if mobile else 'hero.svg',w,h,'Sertan Özcan — full-stack developer based in Türkiye',body)
 
 for mobile in (False, True):
@@ -86,4 +108,28 @@ for mobile in (False, True):
             body += f'<path d="M32 {y+95} H448" stroke="{COLORS["line"]}"/>' if mobile else f'<path d="M{x+287} 84 V212" stroke="{COLORS["line"]}"/>'
     svg('layers-mobile.svg' if mobile else 'layers.svg',w,h,'Mobile, web and backend toolbox',body)
 svg('closing.svg',960,120,'Let’s build something that works beautifully.',f'<ellipse cx="800" cy="80" rx="500" ry="260" fill="url(#warm)"/>'+text(40,54,'Thoughtful interfaces.',28,'text',500)+text(40,89,'Dependable systems.',23,'amber',400)+'<path d="M735 84 C785 84 785 37 842 37 H902 M888 23 L902 37 L888 51" fill="none" stroke="url(#thread)" stroke-width="2"/>')
-print('Generated 5 SVG assets.')
+# Social link artwork: 24px icon grid, self-contained image links in README.
+for name,label,accent in [('portfolio','Portfolio','amber'),('linkedin','LinkedIn','blue'),('github','GitHub','lilac'),('mail','Email','green')]:
+    if name in ['github','linkedin']:
+        mark=f'<rect x="17" y="17" width="30" height="30" rx="7" fill="{COLORS["text"]}"/>'+icon(name,21,21,22)
+    else:
+        shape='<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12H21"/>' if name=='portfolio' else '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/>'
+        mark=f'<g transform="translate(20 20)" fill="none" stroke="{COLORS[accent]}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{shape}</g>'
+    body=mark+text(60,39,label,20,'text',500)+f'<path d="M170 39l12-12m-10 0h10v10" fill="none" stroke="{COLORS[accent]}" stroke-width="2"/>'
+    svg(f'link-{name}.svg',210,64,label,body)
+
+brands=[('typescript','TypeScript'),('react','React'),('nextjs','Next.js'),('nestjs','NestJS'),('spring','Spring'),('java','Java'),('kotlin','Kotlin'),('python','Python'),('go','Go'),('postgresql','PostgreSQL'),('docker','Docker'),('git','Git'),('wordpress','WordPress'),('firebase','Firebase'),('tailwindcss','Tailwind'),('prisma','Prisma')]
+for mobile in (False,True):
+    w,h=(480,568) if mobile else (960,328)
+    body=f'<ellipse cx="{w}" cy="0" rx="440" ry="290" fill="url(#warm)"/>'+text(30,44,'THE TOOLS BEHIND THE BUILD',12,'amber',500,'class="mono"')
+    columns=4 if mobile else 8
+    for i,(name,label) in enumerate(brands):
+        x,y=30+(i%columns)*116,76+(i//columns)*120
+        body+=f'<rect x="{x+16}" y="{y}" width="62" height="62" rx="17" fill="{COLORS["text"]}"/>'+icon(name,x+29,y+13,36)+text(x+47,y+86,label,13,'muted',500,'text-anchor="middle"')
+    svg('toolbox-mobile.svg' if mobile else 'toolbox.svg',w,h,'Technology toolbox including Python, React, TypeScript, Kotlin and Docker',body)
+
+projects=[('capa','Candidate analysis','Application process analysis','Go','go','blue'),('notes','Android notes','Native notes application','Kotlin','kotlin','lilac'),('instagram','Instagram feed','WordPress & Elementor plugin','PHP · WordPress','wordpress','amber'),('nestjs','NestJS + Docker','Backend development repository','TypeScript · Docker','nestjs','green')]
+for name,title,description,stack,brand,accent in projects:
+    body=f'<ellipse cx="420" cy="10" rx="260" ry="190" fill="url(#cool)"/><rect x="26" y="24" width="48" height="48" rx="13" fill="{COLORS["text"]}"/>'+icon(brand,36,34,28)+text(26,112,title,28,'text',500)+text(26,143,description,16,'muted')+text(26,184,stack,13,accent,500)+f'<path d="M386 54l18-18m-15 0h15v15" fill="none" stroke="{COLORS[accent]}" stroke-width="2"/>'
+    svg(f'project-{name}.svg',440,212,title+' — '+description,body)
+print('Generated 15 profile SVG assets.')

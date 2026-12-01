@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 64" role="img" aria-labelledby="title desc">
+<title id="title">Email</title>
+<desc id="desc">Original profile artwork for Sertan Özcan. Decorative motion stops when reduced motion is preferred.</desc>
+<defs>
+  <radialGradient id="warm"><stop stop-color="#f1c18a" stop-opacity=".22"/><stop offset="1" stop-color="#f1c18a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="cool"><stop stop-color="#c59af3" stop-opacity=".2"/><stop offset="1" stop-color="#c59af3" stop-opacity="0"/></radialGradient>
+  <linearGradient id="thread"><stop stop-color="#f1c18a"/><stop offset=".5" stop-color="#c59af3"/><stop offset="1" stop-color="#acd9f9"/></linearGradient>
+  <clipPath id="frame"><rect width="210" height="64" rx="24"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'Schibsted Grotesk', 'Segoe UI', Arial, sans-serif; }
+  .mono { font-family: 'SFMono-Regular', Consolas, monospace; letter-spacing: 2px; }
+  .float { animation: drift 12s cubic-bezier(.4,0,.2,1) infinite; }
+  .signal { stroke-dasharray: 12 800; animation: signal 7s cubic-bezier(.4,0,.2,1) infinite; }
+  .breathe { animation: breathe 9s ease-in-out infinite; }
+  @keyframes breathe { 0%,100% { opacity: .45; transform: translateX(0); } 50% { opacity: .85; transform: translateX(16px); } }
+  @keyframes drift { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  @keyframes signal { from { stroke-dashoffset: 800; } to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .float, .signal, .breathe { animation: none; } }
+</style>
+<g clip-path="url(#frame)">
+<rect width="210" height="64" fill="#11141b"/>
+<g transform="translate(20 20)" fill="none" stroke="#c2ed8e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></g><text x="60" y="39" font-size="20" fill="#f4f0e9" font-weight="500" >Email</text><path d="M170 39l12-12m-10 0h10v10" fill="none" stroke="#c2ed8e" stroke-width="2"/>
+</g>
+<rect x=".5" y=".5" width="209" height="63" rx="23.5" fill="none" stroke="#343b48"/>
+</svg>

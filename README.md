@@ -1,19 +1,24 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Sertan Özcan — full-stack developer in Türkiye. Mobile apps, web experiences and solid backends." />
+  <img src="assets/hero.svg" width="100%" alt="Sertan Özcan — full-stack developer. Mobile apps, web experiences and solid backends. Portfolio: sertanozcan.net." />
 </picture>
 
 <p align="center">
-  <a href="https://sertanozcan.net">Portfolio ↗</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sertanozcnn">LinkedIn ↗</a> &nbsp;·&nbsp;
-  <a href="mailto:sertanozcan.tr@gmail.com">Get in touch ↗</a>
+  <a href="https://sertanozcan.net"><img src="assets/link-portfolio.svg" width="180" alt="Visit sertanozcan.net — Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sertanozcnn"><img src="assets/link-linkedin.svg" width="180" alt="Connect on LinkedIn" /></a>
+  <a href="https://github.com/sertanozcnn?tab=repositories"><img src="assets/link-github.svg" width="180" alt="Explore my GitHub repositories" /></a>
+  <a href="mailto:sertanozcan.tr@gmail.com"><img src="assets/link-mail.svg" width="180" alt="Send me an email" /></a>
 </p>
+
+<p align="center"><img src="assets/avatar.png" width="88" alt="Sertan Özcan's GitHub profile picture" /></p>
 
 # Building the whole product.
 
-I'm **Sertan**, a full-stack developer based in Türkiye. I build mobile applications with React Native and Expo, web interfaces with React and Next.js, and backend systems with NestJS and Spring Boot.
+I'm **Sertan Özcan**, a full-stack developer based in Türkiye. I build mobile applications with **React Native & Expo**, web interfaces with **React & Next.js**, and backend systems with **NestJS & Spring Boot**.
 
-My focus is the connection between those layers: clear interfaces, maintainable architecture, and a product that works as a whole.
+I care about how those layers connect: clear interfaces, maintainable architecture, and a product that works as a whole.
+
+**Find my work at [sertanozcan.net ↗](https://sertanozcan.net)**
 
 <br />
 
@@ -24,47 +29,48 @@ My focus is the connection between those layers: clear interfaces, maintainable 
 
 ## Selected repositories
 
-A few public projects across the stack. More work is available on my [portfolio](https://sertanozcan.net).
+Different layers, different tools. A selection of my public work:
 
-### [Candidate Application Process Analysis ↗](https://github.com/sertanozcnn/candidate-application-process-analysis)
+<a href="https://github.com/sertanozcnn/candidate-application-process-analysis"><img src="assets/project-capa.svg" width="440" alt="Candidate Application Process Analysis — Go. Open repository." /></a>
+<a href="https://github.com/sertanozcnn/Notes-App-Advanced-Kotlin"><img src="assets/project-notes.svg" width="440" alt="Android Notes — Kotlin. Open repository." /></a>
+<a href="https://github.com/sertanozcnn/instagram-feed-wordpress-plugin"><img src="assets/project-instagram.svg" width="440" alt="Instagram Feed — WordPress and Elementor plugin. Open repository." /></a>
+<a href="https://github.com/sertanozcnn/nestjs-docker"><img src="assets/project-nestjs.svg" width="440" alt="NestJS and Docker — TypeScript backend repository. Open repository." /></a>
 
-Candidate application process analysis project. &nbsp; **Go**
+[Explore all repositories ↗](https://github.com/sertanozcnn?tab=repositories)
 
-### [Notes App · Advanced Kotlin ↗](https://github.com/sertanozcnn/Notes-App-Advanced-Kotlin)
+## My toolbox
 
-A native Android notes application. &nbsp; **Kotlin**
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/toolbox-mobile.svg" />
+  <img src="assets/toolbox.svg" width="100%" alt="TypeScript, React, Next.js, NestJS, Spring, Java, Kotlin, Python, Go, PostgreSQL, Docker, Git, WordPress, Firebase, Tailwind CSS and Prisma." />
+</picture>
 
-### [Instagram Feed · WordPress ↗](https://github.com/sertanozcnn/instagram-feed-wordpress-plugin)
+## A little activity, a little play
 
-Instagram feed plugin for WordPress and Elementor. &nbsp; **PHP**
+Public GitHub numbers, refreshed daily with Python and GitHub Actions.
 
-<br />
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/activity-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/activity.svg" width="100%" alt="Public repository, follower and repository-star counts, with an update timestamp. View my GitHub profile for current activity." />
+</picture>
 
-## Beyond the main stack
+### Contributions, with a twist
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | TypeScript · JavaScript · Kotlin · Java · Python · C# |
-| Data & services | PostgreSQL · Prisma · Firebase · Cloudflare R2 |
-| Delivery & tools | Docker · Git · EAS Build · Figma |
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake-dark-static.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake-static.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake.svg" width="100%" alt="A snake travels through my GitHub contribution grid. A static version is shown when reduced motion is preferred." />
+</picture>
 
-## On GitHub
-
-Explore my [public repositories](https://github.com/sertanozcnn?tab=repositories) and [contribution activity](https://github.com/sertanozcnn?tab=overview).
-
-<details>
-  <summary>View the contribution snake</summary>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake.svg" width="100%" alt="Animated visualization of Sertan's GitHub contributions. The contribution activity link above provides the accessible overview." />
-  </picture>
-</details>
+[View contribution activity ↗](https://github.com/sertanozcnn?tab=overview)
 
 <br />
 
 <img src="assets/closing.svg" width="100%" alt="Thoughtful interfaces. Dependable systems." />
 
 <p align="center">
-  Have a product in mind? <a href="mailto:sertanozcan.tr@gmail.com">Let's talk ↗</a>
+  <a href="https://sertanozcan.net"><img src="assets/link-portfolio.svg" width="180" alt="Portfolio — sertanozcan.net" /></a>
+  <a href="https://www.linkedin.com/in/sertanozcnn"><img src="assets/link-linkedin.svg" width="180" alt="LinkedIn — sertanozcnn" /></a>
+  <a href="mailto:sertanozcan.tr@gmail.com"><img src="assets/link-mail.svg" width="180" alt="Let's talk by email" /></a>
 </p>
