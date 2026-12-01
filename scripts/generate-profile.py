@@ -85,7 +85,7 @@ for mobile in (False, True):
     body += text(x,109 if mobile else 132,'Sertan Özcan',43 if mobile else 58,'text',600,'letter-spacing="-1.5"')
     body += text(x,158 if mobile else 193,'Full-stack developer.',35 if mobile else 43,'text',600,'letter-spacing="-1.5"')
     body += text(x,204 if mobile else 246,'Mobile apps. Web experiences. Solid backends.',16 if mobile else 18,'muted')
-    body += text(x,238 if mobile else 324,'SERTANOZCAN.NET  /  TÜRKİYE',11,'muted',500,'class="mono"')
+    body += text(x,238 if mobile else 324,'SERTANOZCAN.DEV  /  TÜRKİYE',11,'muted',500,'class="mono"')
     body += illustration(88,274,.94) if mobile else illustration(619,70,.94)
     body += '<g class="breathe"><path d="M-40 365 C220 240 320 500 620 350 S900 180 1050 320" fill="none" stroke="url(#thread)" stroke-width="2" opacity=".5"/></g>'
     bx,by = (58,350) if mobile else (620,270)
@@ -109,7 +109,7 @@ for mobile in (False, True):
     svg('layers-mobile.svg' if mobile else 'layers.svg',w,h,'Mobile, web and backend toolbox',body)
 svg('closing.svg',960,120,'Let’s build something that works beautifully.',f'<ellipse cx="800" cy="80" rx="500" ry="260" fill="url(#warm)"/>'+text(40,54,'Thoughtful interfaces.',28,'text',500)+text(40,89,'Dependable systems.',23,'amber',400)+'<path d="M735 84 C785 84 785 37 842 37 H902 M888 23 L902 37 L888 51" fill="none" stroke="url(#thread)" stroke-width="2"/>')
 # Social link artwork: 24px icon grid, self-contained image links in README.
-for name,label,accent in [('portfolio','Portfolio','amber'),('linkedin','LinkedIn','blue'),('github','GitHub','lilac'),('mail','Email','green')]:
+for name,label,accent in [('linkedin','LinkedIn','blue'),('github','GitHub','lilac'),('mail','Email','green')]:
     if name in ['github','linkedin']:
         mark=f'<rect x="17" y="17" width="30" height="30" rx="7" fill="{COLORS["text"]}"/>'+icon(name,21,21,22)
     else:
@@ -117,6 +117,10 @@ for name,label,accent in [('portfolio','Portfolio','amber'),('linkedin','LinkedI
         mark=f'<g transform="translate(20 20)" fill="none" stroke="{COLORS[accent]}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{shape}</g>'
     body=mark+text(60,39,label,20,'text',500)+f'<path d="M170 39l12-12m-10 0h10v10" fill="none" stroke="{COLORS[accent]}" stroke-width="2"/>'
     svg(f'link-{name}.svg',210,64,label,body)
+
+# Prominent portfolio destination; one image link above the social row.
+body = f'<ellipse cx="520" cy="30" rx="430" ry="220" fill="url(#warm)"/><circle cx="49" cy="50" r="17" fill="none" stroke="{COLORS["amber"]}" stroke-width="1.8"/><ellipse cx="49" cy="50" rx="7" ry="17" fill="none" stroke="{COLORS["amber"]}" stroke-width="1.8"/><path d="M32 50H66" stroke="{COLORS["amber"]}" stroke-width="1.8"/>' + text(92,35,'PORTFOLIO',11,'amber',500,'class="mono"') + text(90,73,'sertanozcan.dev',35,'text',600,'letter-spacing="-.7"') + f'<path d="M574 64l23-23m-20 0h20v20" fill="none" stroke="{COLORS["amber"]}" stroke-width="2.5"/>'
+svg('link-portfolio.svg',640,100,'Portfolio — sertanozcan.dev',body)
 
 brands=[('typescript','TypeScript'),('react','React'),('nextjs','Next.js'),('nestjs','NestJS'),('spring','Spring'),('java','Java'),('kotlin','Kotlin'),('python','Python'),('go','Go'),('postgresql','PostgreSQL'),('docker','Docker'),('git','Git'),('wordpress','WordPress'),('firebase','Firebase'),('tailwindcss','Tailwind'),('prisma','Prisma')]
 for mobile in (False,True):
@@ -130,6 +134,6 @@ for mobile in (False,True):
 
 projects=[('capa','Candidate analysis','Application process analysis','Go','go','blue'),('notes','Android notes','Native notes application','Kotlin','kotlin','lilac'),('instagram','Instagram feed','WordPress & Elementor plugin','PHP · WordPress','wordpress','amber'),('nestjs','NestJS + Docker','Backend development repository','TypeScript · Docker','nestjs','green')]
 for name,title,description,stack,brand,accent in projects:
-    body=f'<ellipse cx="420" cy="10" rx="260" ry="190" fill="url(#cool)"/><rect x="26" y="24" width="48" height="48" rx="13" fill="{COLORS["text"]}"/>'+icon(brand,36,34,28)+text(26,112,title,28,'text',500)+text(26,143,description,16,'muted')+text(26,184,stack,13,accent,500)+f'<path d="M386 54l18-18m-15 0h15v15" fill="none" stroke="{COLORS[accent]}" stroke-width="2"/>'
-    svg(f'project-{name}.svg',440,212,title+' — '+description,body)
+    body=f'<ellipse cx="420" cy="10" rx="260" ry="190" fill="url(#cool)"/><rect x="26" y="24" width="48" height="48" rx="13" fill="{COLORS["text"]}"/>'+icon(brand,36,34,28)+text(26,108,title,28,'text',500)+text(26,143,stack,20,accent,500)+f'<path d="M386 54l18-18m-15 0h15v15" fill="none" stroke="{COLORS[accent]}" stroke-width="2"/>'
+    svg(f'project-{name}.svg',440,170,title+' — '+description,body)
 print('Generated 15 profile SVG assets.')

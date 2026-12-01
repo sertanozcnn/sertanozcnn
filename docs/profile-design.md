@@ -6,7 +6,7 @@ Original charcoal, amber and lavender artwork gives the profile an editorial pro
 
 - Original hero with moving UI tiles, React/Python/TypeScript badges, a flowing thread and a breathing light line. Premium easing: cubic-bezier(.4,0,.2,1), 7/9/12-second loops. Body copy remains static.
 - Responsive hero, product-layer panel, 16-logo toolbox and public statistics have separate mobile compositions at 600px.
-- Four SVG social links include Portfolio, LinkedIn, GitHub and Email; native anchors provide keyboard interaction. Four public project cards include technology marks and accessible names.
+- A prominent portfolio band names sertanozcan.dev directly above the LinkedIn, GitHub and Email row. Social links appear once at the top. Four compact public project cards use an explicit two-column HTML table so GitHub does not wrap them into a long single-column list; each has a technology mark and accessible link name.
 - `assets/avatar.png` is the owner’s actual GitHub profile mark. The portfolio exposes a default Vite favicon, so that unrelated icon was not reused.
 - Icon source, original grid rules and license are documented in [assets/icons/README.md](../assets/icons/README.md). Devicon marks are embedded locally; external runtime icon services are unnecessary.
 - No invented metrics, proficiency percentages, endorsements or private repository links.
@@ -26,3 +26,9 @@ Original charcoal, amber and lavender artwork gives the profile an editorial pro
 ## Validation
 
 GitHub Markdown API render passed. Browser preview loaded all images with no horizontal overflow in regular and narrow layouts; mobile sources and two-column social links selected correctly. A 390px viewport request reports 520px in this browser, so true 390px device testing remains unverified. Wide layout and keyboard focus were checked during the original design; this pass inspected the new mobile and regular layouts. Browser computed styles confirm 7/9/12-second hero animations and `animation: none` for static contribution cells. OS reduced-motion emulation was unavailable; media rules and source ordering were inspected. XML parsing and deterministic generation are checked before commit. Live workflow and published assets are checked after push.
+
+## Portfolio address and repository layout update
+
+The owner corrected the canonical portfolio address to `https://sertanozcan.dev`. README destinations, alternative text and both hero variants now use that domain. The portfolio SVG displays the address prominently. Repeated footer links were removed; the project area is an explicit 2×2 layout with shorter cards.
+
+This update passed GitHub Markdown rendering, SVG XML parsing, domain replacement and duplicate-social-link checks. Browser preview showed two equal project columns without overflow in regular and narrow (reported 520px) layouts.

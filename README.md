@@ -1,10 +1,13 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Sertan Özcan — full-stack developer. Mobile apps, web experiences and solid backends. Portfolio: sertanozcan.net." />
+  <img src="assets/hero.svg" width="100%" alt="Sertan Özcan — full-stack developer. Mobile apps, web experiences and solid backends. Portfolio: sertanozcan.dev." />
 </picture>
 
 <p align="center">
-  <a href="https://sertanozcan.net"><img src="assets/link-portfolio.svg" width="180" alt="Visit sertanozcan.net — Portfolio" /></a>
+  <a href="https://sertanozcan.dev"><img src="assets/link-portfolio.svg" width="640" alt="Portfolio — sertanozcan.dev" /></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/sertanozcnn"><img src="assets/link-linkedin.svg" width="180" alt="Connect on LinkedIn" /></a>
   <a href="https://github.com/sertanozcnn?tab=repositories"><img src="assets/link-github.svg" width="180" alt="Explore my GitHub repositories" /></a>
   <a href="mailto:sertanozcan.tr@gmail.com"><img src="assets/link-mail.svg" width="180" alt="Send me an email" /></a>
@@ -18,7 +21,7 @@ I'm **Sertan Özcan**, a full-stack developer based in Türkiye. I build mobile 
 
 I care about how those layers connect: clear interfaces, maintainable architecture, and a product that works as a whole.
 
-**Find my work at [sertanozcan.net ↗](https://sertanozcan.net)**
+**Find my work at [sertanozcan.dev ↗](https://sertanozcan.dev)**
 
 <br />
 
@@ -31,10 +34,16 @@ I care about how those layers connect: clear interfaces, maintainable architectu
 
 Different layers, different tools. A selection of my public work:
 
-<a href="https://github.com/sertanozcnn/candidate-application-process-analysis"><img src="assets/project-capa.svg" width="440" alt="Candidate Application Process Analysis — Go. Open repository." /></a>
-<a href="https://github.com/sertanozcnn/Notes-App-Advanced-Kotlin"><img src="assets/project-notes.svg" width="440" alt="Android Notes — Kotlin. Open repository." /></a>
-<a href="https://github.com/sertanozcnn/instagram-feed-wordpress-plugin"><img src="assets/project-instagram.svg" width="440" alt="Instagram Feed — WordPress and Elementor plugin. Open repository." /></a>
-<a href="https://github.com/sertanozcnn/nestjs-docker"><img src="assets/project-nestjs.svg" width="440" alt="NestJS and Docker — TypeScript backend repository. Open repository." /></a>
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/sertanozcnn/candidate-application-process-analysis"><img src="assets/project-capa.svg" width="100%" alt="Candidate Application Process Analysis — Go. Open repository." /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sertanozcnn/Notes-App-Advanced-Kotlin"><img src="assets/project-notes.svg" width="100%" alt="Android Notes — Kotlin. Open repository." /></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/sertanozcnn/instagram-feed-wordpress-plugin"><img src="assets/project-instagram.svg" width="100%" alt="Instagram Feed — WordPress and Elementor plugin. Open repository." /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sertanozcnn/nestjs-docker"><img src="assets/project-nestjs.svg" width="100%" alt="NestJS and Docker — TypeScript backend repository. Open repository." /></a></td>
+  </tr>
+</table>
 
 [Explore all repositories ↗](https://github.com/sertanozcnn?tab=repositories)
 
@@ -68,9 +77,3 @@ Public GitHub numbers, refreshed daily with Python and GitHub Actions.
 <br />
 
 <img src="assets/closing.svg" width="100%" alt="Thoughtful interfaces. Dependable systems." />
-
-<p align="center">
-  <a href="https://sertanozcan.net"><img src="assets/link-portfolio.svg" width="180" alt="Portfolio — sertanozcan.net" /></a>
-  <a href="https://www.linkedin.com/in/sertanozcnn"><img src="assets/link-linkedin.svg" width="180" alt="LinkedIn — sertanozcnn" /></a>
-  <a href="mailto:sertanozcan.tr@gmail.com"><img src="assets/link-mail.svg" width="180" alt="Let's talk by email" /></a>
-</p>
