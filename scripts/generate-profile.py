@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape
 import re
 import xml.etree.ElementTree as ET
+from profile_typography import outline_svg
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'assets'
@@ -52,7 +53,7 @@ def svg(name, w, h, title, body):
 <rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="23.5" fill="none" stroke="{COLORS['line']}"/>
 </svg>
 '''
-    (ASSETS / name).write_text(content)
+    (ASSETS / name).write_text(outline_svg(content))
 
 def illustration(x, y, scale=1):
     return f'''<g transform="translate({x} {y}) scale({scale})">

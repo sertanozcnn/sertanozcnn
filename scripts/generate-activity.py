@@ -1,5 +1,6 @@
 """Build profile statistics from public GitHub API data; no private activity claims."""
 import json
+from profile_typography import outline_svg
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -33,5 +34,5 @@ for mobile in (False, True):
         body += f'<text x="{x+110 if mobile else x}" y="{y-8 if mobile else y+35}" fill="#b7bfcd" font-size="12" letter-spacing="1.5">{label}</text>'
     body += f'<text x="30" y="{height-17}" fill="#b7bfcd" font-size="11">PUBLIC GITHUB DATA · {date}</text>'
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title"><title id="title">Public GitHub statistics for Sertan Özcan, updated {date}</title><rect width="{width}" height="{height}" rx="24" fill="#1b202a"/><g font-family="Segoe UI,Arial,sans-serif">{body}</g></svg>'
-    (OUT / ('activity-mobile.svg' if mobile else 'activity.svg')).write_text(svg)
+    (OUT / ('activity-mobile.svg' if mobile else 'activity.svg')).write_text(outline_svg(svg))
 print('Generated public GitHub statistics.')

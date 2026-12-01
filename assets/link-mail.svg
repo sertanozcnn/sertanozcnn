@@ -2,10 +2,10 @@
 <title id="title">Email</title>
 <desc id="desc">Original profile artwork for Sertan Özcan. Decorative motion stops when reduced motion is preferred.</desc>
 <defs>
-  <radialGradient id="warm"><stop stop-color="#f1c18a" stop-opacity=".22"/><stop offset="1" stop-color="#f1c18a" stop-opacity="0"/></radialGradient>
-  <radialGradient id="cool"><stop stop-color="#c59af3" stop-opacity=".2"/><stop offset="1" stop-color="#c59af3" stop-opacity="0"/></radialGradient>
-  <linearGradient id="thread"><stop stop-color="#f1c18a"/><stop offset=".5" stop-color="#c59af3"/><stop offset="1" stop-color="#acd9f9"/></linearGradient>
-  <clipPath id="frame"><rect width="210" height="64" rx="24"/></clipPath>
+  <radialGradient id="warm"><stop stop-color="#f1c18a" stop-opacity=".22" /><stop offset="1" stop-color="#f1c18a" stop-opacity="0" /></radialGradient>
+  <radialGradient id="cool"><stop stop-color="#c59af3" stop-opacity=".2" /><stop offset="1" stop-color="#c59af3" stop-opacity="0" /></radialGradient>
+  <linearGradient id="thread"><stop stop-color="#f1c18a" /><stop offset=".5" stop-color="#c59af3" /><stop offset="1" stop-color="#acd9f9" /></linearGradient>
+  <clipPath id="frame"><rect width="210" height="64" rx="24" /></clipPath>
 </defs>
 <style>
   text { font-family: 'Schibsted Grotesk', 'Segoe UI', Arial, sans-serif; }
@@ -19,8 +19,8 @@
   @media (prefers-reduced-motion: reduce) { .float, .signal, .breathe { animation: none; } }
 </style>
 <g clip-path="url(#frame)">
-<rect width="210" height="64" fill="#11141b"/>
-<g transform="translate(20 20)" fill="none" stroke="#c2ed8e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></g><text x="60" y="39" font-size="20" fill="#f4f0e9" font-weight="500" >Email</text><path d="M170 39l12-12m-10 0h10v10" fill="none" stroke="#c2ed8e" stroke-width="2"/>
+<rect width="210" height="64" fill="#11141b" />
+<g transform="translate(20 20)" fill="none" stroke="#c2ed8e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M3 7l9 6 9-6" /></g><path d="M61.544 39V24.938H70.989V26.683H63.643V30.686H70.022V32.401H63.643V37.255H71.126V39ZM73.35 39V28.453H75.238V30.23Q75.634 29.383 76.481 28.798Q77.329 28.213 78.487 28.213Q79.547 28.213 80.319 28.777Q81.09 29.341 81.468 30.384Q81.992 29.383 82.863 28.798Q83.735 28.213 84.852 28.213Q86.388 28.213 87.263 29.32Q88.139 30.426 88.139 32.416V39H86.154V32.5Q86.154 31.683 85.986 31.079Q85.818 30.475 85.426 30.14Q85.034 29.806 84.346 29.806Q83.581 29.806 82.99 30.255Q82.398 30.705 82.068 31.547Q81.737 32.388 81.737 33.57V39H79.752V32.5Q79.752 31.683 79.584 31.078Q79.417 30.473 79.028 30.139Q78.639 29.806 77.961 29.806Q77.196 29.806 76.6 30.25Q76.005 30.695 75.67 31.538Q75.335 32.38 75.335 33.571V39ZM93.799 39.239Q92.756 39.239 91.959 38.848Q91.163 38.456 90.718 37.753Q90.273 37.049 90.273 36.116Q90.273 35.118 90.857 34.319Q91.441 33.521 92.629 33.056Q93.818 32.591 95.629 32.591H97.313L97.137 32.792V32.207Q97.137 30.998 96.664 30.366Q96.191 29.733 95.084 29.733Q94.037 29.733 93.475 30.277Q92.914 30.821 92.858 31.754L90.71 31.309Q90.817 30.452 91.387 29.751Q91.956 29.05 92.927 28.63Q93.897 28.21 95.215 28.21Q96.525 28.21 97.375 28.683Q98.224 29.156 98.639 30.089Q99.053 31.021 99.053 32.406V36.886Q99.053 37.21 99.146 37.318Q99.238 37.425 99.541 37.425H100.104V39H98.966Q98.174 39 97.685 38.542Q97.197 38.084 97.197 37.332V36.656L97.514 36.708Q97.365 37.121 97.085 37.56Q96.804 37.999 96.36 38.382Q95.916 38.764 95.283 39.002Q94.651 39.239 93.799 39.239ZM94.296 37.704Q95.072 37.704 95.72 37.327Q96.368 36.949 96.76 36.156Q97.151 35.363 97.151 34.113V33.987H95.615Q94.386 33.987 93.684 34.31Q92.981 34.633 92.69 35.107Q92.399 35.58 92.399 36.045Q92.399 36.488 92.601 36.864Q92.802 37.24 93.222 37.472Q93.641 37.704 94.296 37.704ZM102.296 39V28.453H104.281V39ZM103.288 26.824Q102.639 26.824 102.204 26.389Q101.77 25.955 101.77 25.305Q101.77 24.647 102.204 24.217Q102.639 23.786 103.288 23.786Q103.946 23.786 104.376 24.217Q104.807 24.647 104.807 25.305Q104.807 25.955 104.376 26.389Q103.946 26.824 103.288 26.824ZM109.126 39Q108.351 39 107.839 38.543Q107.327 38.085 107.327 37.332V24.352H109.312V36.886Q109.312 37.21 109.405 37.317Q109.498 37.425 109.801 37.425H110.768V39Z" fill="#f4f0e9" aria-label="Email" /><path d="M170 39l12-12m-10 0h10v10" fill="none" stroke="#c2ed8e" stroke-width="2" />
 </g>
-<rect x=".5" y=".5" width="209" height="63" rx="23.5" fill="none" stroke="#343b48"/>
+<rect x=".5" y=".5" width="209" height="63" rx="23.5" fill="none" stroke="#343b48" />
 </svg>

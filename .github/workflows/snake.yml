@@ -10,6 +10,9 @@ on:
       - .github/workflows/snake.yml
       - scripts/generate-activity.py
       - scripts/create-static-snake.py
+      - scripts/profile_typography.py
+      - scripts/requirements.txt
+      - assets/fonts/**
 
 permissions:
   contents: write
@@ -25,6 +28,8 @@ jobs:
     steps:
       - name: Check out profile scripts
         uses: actions/checkout@v4
+      - name: Install font outline build dependency
+        run: python3 -m pip install -r scripts/requirements.txt
       - name: Generate light and dark contribution artwork
         uses: Platane/snk/svg-only@v3
         with:

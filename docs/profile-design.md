@@ -40,3 +40,9 @@ The portfolio link now uses the same 210×64 SVG canvas and 180px README display
 At the owner’s request, Selected repositories was removed entirely from README. The four unused project SVGs and their generation code were also removed. The top GitHub link still opens the repository list. Earlier layout-validation notes describe the previous design.
 
 An extra HTML line break separates the hero from the top social links, providing more breathing room without changing link sizes.
+
+## Schibsted Grotesk
+
+All original SVG labels and generated activity labels now use real Schibsted Grotesk outlines, including small captions. `scripts/profile_typography.py` converts characters from the licensed variable font at each requested weight into SVG paths. Native README paragraphs remain GitHub text. Titles, descriptions, image alternatives and path labels preserve the readable wording for accessibility.
+
+Install build dependencies with `python3 -m pip install -r scripts/requirements.txt` before running the two generation scripts. FontTools is a build-time dependency only. The unmodified font and its OFL license live in `assets/fonts/`; no visitor font request or client script is required. Brand marks retain their original artwork. Desktop/mobile heroes, social card and mobile toolbox were inspected in the browser; XML checks confirm that profile and activity SVGs no longer contain font-dependent text nodes.
