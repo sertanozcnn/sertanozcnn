@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">
+<title id="title">Sertan Özcan — full-stack developer based in Türkiye</title>
+<desc id="desc">Original profile artwork for Sertan Özcan. Decorative motion stops when reduced motion is preferred.</desc>
+<defs>
+  <radialGradient id="warm"><stop stop-color="#f1c18a" stop-opacity=".22"/><stop offset="1" stop-color="#f1c18a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="cool"><stop stop-color="#c59af3" stop-opacity=".2"/><stop offset="1" stop-color="#c59af3" stop-opacity="0"/></radialGradient>
+  <linearGradient id="thread"><stop stop-color="#f1c18a"/><stop offset=".5" stop-color="#c59af3"/><stop offset="1" stop-color="#acd9f9"/></linearGradient>
+  <clipPath id="frame"><rect width="960" height="400" rx="24"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'Schibsted Grotesk', 'Segoe UI', Arial, sans-serif; }
+  .mono { font-family: 'SFMono-Regular', Consolas, monospace; letter-spacing: 2px; }
+  .float { animation: drift 12s cubic-bezier(.4,0,.2,1) infinite; }
+  .signal { stroke-dasharray: 8 800; animation: signal 4.8s cubic-bezier(.4,0,.2,1) 1; }
+  @keyframes drift { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  @keyframes signal { from { stroke-dashoffset: 800; } to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .float, .signal { animation: none; } }
+</style>
+<g clip-path="url(#frame)">
+<rect width="960" height="400" fill="#11141b"/>
+<ellipse cx="115.19999999999999" cy="0" rx="400" ry="280" fill="url(#warm)"/><ellipse cx="960" cy="400" rx="460" ry="360" fill="url(#cool)"/><text x="52" y="51" font-size="12" fill="#f1c18a" font-weight="500" class="mono">SERTAN ÖZCAN / DEVELOPER</text><text x="52" y="132" font-size="52" fill="#f4f0e9" font-weight="600" letter-spacing="-1.5">From interface</text><text x="52" y="193" font-size="52" fill="#f4f0e9" font-weight="600" letter-spacing="-1.5">to infrastructure.</text><text x="52" y="246" font-size="18" fill="#b7bfcd" font-weight="400" >Mobile apps. Web experiences. Solid backends.</text><text x="52" y="324" font-size="11" fill="#b7bfcd" font-weight="500" class="mono">BASED IN TÜRKİYE</text><g transform="translate(619 70) scale(0.94)">
+<path d="M0 145 C70 145 65 45 155 45 S230 190 320 145" fill="none" stroke="url(#thread)" stroke-width="1.5" opacity=".5"/>
+<path class="signal" d="M0 145 C70 145 65 45 155 45 S230 190 320 145" fill="none" stroke="#f1c18a" stroke-width="3"/>
+<g class="float">
+<rect x="60" y="32" width="170" height="184" rx="15" fill="#1b202a" stroke="#343b48"/>
+<path d="M60 69 H230" stroke="#343b48"/>
+<circle cx="78" cy="51" r="3" fill="#f1c18a"/>
+<circle cx="90" cy="51" r="3" fill="#c59af3"/>
+<circle cx="102" cy="51" r="3" fill="#c2ed8e"/>
+<text x="80" y="105" font-size="28" fill="#f1c18a" font-weight="500" >&lt;/&gt;</text>
+<path d="M82 130 H191 M82 145 H159 M82 160 H182" stroke="#b7bfcd" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<rect x="80" y="180" width="70" height="18" rx="9" fill="#f1c18a" fill-opacity=".15"/>
+<text x="89" y="193" font-size="9" fill="#f1c18a" font-weight="500" class="mono">BUILD</text>
+</g>
+<g transform="translate(206 115) rotate(8)">
+<rect width="91" height="155" rx="17" fill="#11141b" stroke="#b7bfcd"/>
+<rect x="8" y="9" width="75" height="137" rx="11" fill="#1b202a"/>
+<rect x="29" y="16" width="34" height="4" rx="2" fill="#343b48"/>
+<rect x="18" y="39" width="55" height="42" rx="8" fill="url(#thread)" opacity=".8"/>
+<path d="M20 99 H69 M20 111 H55 M20 123 H63" stroke="#b7bfcd" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+</g></g>
+</g>
+<rect x=".5" y=".5" width="959" height="399" rx="23.5" fill="none" stroke="#343b48"/>
+</svg>

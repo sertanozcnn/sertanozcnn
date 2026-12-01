@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 468" role="img" aria-labelledby="title desc">
+<title id="title">Mobile, web and backend toolbox</title>
+<desc id="desc">Original profile artwork for Sertan Özcan. Decorative motion stops when reduced motion is preferred.</desc>
+<defs>
+  <radialGradient id="warm"><stop stop-color="#f1c18a" stop-opacity=".22"/><stop offset="1" stop-color="#f1c18a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="cool"><stop stop-color="#c59af3" stop-opacity=".2"/><stop offset="1" stop-color="#c59af3" stop-opacity="0"/></radialGradient>
+  <linearGradient id="thread"><stop stop-color="#f1c18a"/><stop offset=".5" stop-color="#c59af3"/><stop offset="1" stop-color="#acd9f9"/></linearGradient>
+  <clipPath id="frame"><rect width="480" height="468" rx="24"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'Schibsted Grotesk', 'Segoe UI', Arial, sans-serif; }
+  .mono { font-family: 'SFMono-Regular', Consolas, monospace; letter-spacing: 2px; }
+  .float { animation: drift 12s cubic-bezier(.4,0,.2,1) infinite; }
+  .signal { stroke-dasharray: 8 800; animation: signal 4.8s cubic-bezier(.4,0,.2,1) 1; }
+  @keyframes drift { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  @keyframes signal { from { stroke-dashoffset: 800; } to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .float, .signal { animation: none; } }
+</style>
+<g clip-path="url(#frame)">
+<rect width="480" height="468" fill="#11141b"/>
+<ellipse cx="480" cy="0" rx="440" ry="290" fill="url(#cool)"/><text x="32" y="44" font-size="12" fill="#c59af3" font-weight="500" class="mono">ONE PRODUCT. EVERY LAYER.</text><text x="32" y="94" font-size="12" fill="#f1c18a" font-weight="500" class="mono">01</text><text x="70" y="96" font-size="25" fill="#f4f0e9" font-weight="500" >Mobile</text><text x="32" y="133" font-size="16" fill="#b7bfcd" font-weight="400" >React Native · Expo</text><text x="32" y="161" font-size="16" fill="#b7bfcd" font-weight="400" >NativeWind · EAS Build</text><path d="M32 189 H448" stroke="#343b48"/><text x="32" y="224" font-size="12" fill="#acd9f9" font-weight="500" class="mono">02</text><text x="70" y="226" font-size="25" fill="#f4f0e9" font-weight="500" >Web</text><text x="32" y="263" font-size="16" fill="#b7bfcd" font-weight="400" >React · Next.js · TypeScript</text><text x="32" y="291" font-size="16" fill="#b7bfcd" font-weight="400" >Tailwind CSS · WordPress</text><path d="M32 319 H448" stroke="#343b48"/><text x="32" y="354" font-size="12" fill="#c2ed8e" font-weight="500" class="mono">03</text><text x="70" y="356" font-size="25" fill="#f4f0e9" font-weight="500" >Backend</text><text x="32" y="393" font-size="16" fill="#b7bfcd" font-weight="400" >NestJS · Spring Boot</text><text x="32" y="421" font-size="16" fill="#b7bfcd" font-weight="400" >Prisma · PostgreSQL · Docker</text>
+</g>
+<rect x=".5" y=".5" width="479" height="467" rx="23.5" fill="none" stroke="#343b48"/>
+</svg>
