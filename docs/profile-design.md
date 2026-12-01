@@ -46,3 +46,11 @@ An extra HTML line break separates the hero from the top social links, providing
 All original SVG labels and generated activity labels now use real Schibsted Grotesk outlines, including small captions. `scripts/profile_typography.py` converts characters from the licensed variable font at each requested weight into SVG paths. Native README paragraphs remain GitHub text. Titles, descriptions, image alternatives and path labels preserve the readable wording for accessibility.
 
 Install build dependencies with `python3 -m pip install -r scripts/requirements.txt` before running the two generation scripts. FontTools is a build-time dependency only. The unmodified font and its OFL license live in `assets/fonts/`; no visitor font request or client script is required. Brand marks retain their original artwork. Desktop/mobile heroes, social card and mobile toolbox were inspected in the browser; XML checks confirm that profile and activity SVGs no longer contain font-dependent text nodes.
+
+## CV-aligned profile language
+
+The biography now follows the owner-supplied CV: web applications, backend services, CMS/management interfaces, REST APIs, Odoo ERP integrations, automation and delivery. Spring Boot and the mobile-first wording were removed. The hero illustration now uses a server panel rather than a phone; the skills panel is Web / Backend / ERP. Toolbox marks were aligned with the CV by replacing Spring, Kotlin, Go and Firebase with Node.js, Express, MySQL and Linux.
+
+Four Schibsted Grotesk SVG heading images live inside native H1/H2/H3 elements with descriptive alternatives. Body paragraphs remain native, selectable text. No CV PDF, references, personal phone numbers or employment dates were copied into the repository. Only the requested professional summary informed public copy.
+
+Generation now produces 15 original SVGs. XML and GitHub Markdown rendering passed; desktop and narrow preview were inspected without horizontal overflow. The narrow viewport still reports 520px for a 390px request, so true 390px device testing remains unverified.

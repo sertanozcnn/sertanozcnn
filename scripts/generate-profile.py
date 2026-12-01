@@ -70,12 +70,13 @@ def illustration(x, y, scale=1):
 <rect x="80" y="180" width="70" height="18" rx="9" fill="{COLORS['amber']}" fill-opacity=".15"/>
 {text(89,193,'BUILD',9,'amber',500,'class="mono"')}
 </g>
-<g transform="translate(206 115) rotate(8)">
-<rect width="91" height="155" rx="17" fill="{COLORS['bg']}" stroke="{COLORS['muted']}"/>
-<rect x="8" y="9" width="75" height="137" rx="11" fill="{COLORS['panel']}"/>
-<rect x="29" y="16" width="34" height="4" rx="2" fill="{COLORS['line']}"/>
-<rect x="18" y="39" width="55" height="42" rx="8" fill="url(#thread)" opacity=".8"/>
-<path d="M20 99 H69 M20 111 H55 M20 123 H63" stroke="{COLORS['muted']}" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<g transform="translate(206 120)">
+<rect width="105" height="128" rx="12" fill="{COLORS['bg']}" stroke="{COLORS['muted']}"/>
+<path d="M0 43H105M0 85H105" stroke="{COLORS['line']}"/>
+<path d="M17 21H60M17 64H60M17 106H60" stroke="{COLORS['muted']}" stroke-width="3" stroke-linecap="round"/>
+<circle cx="85" cy="21" r="4" fill="{COLORS['amber']}"/>
+<circle cx="85" cy="64" r="4" fill="{COLORS['blue']}"/>
+<circle cx="85" cy="106" r="4" fill="{COLORS['green']}"/>
 </g></g>'''
 
 for mobile in (False, True):
@@ -85,7 +86,7 @@ for mobile in (False, True):
     body += text(x,47 if mobile else 51,'SERTAN ÖZCAN / DEVELOPER',12,'amber',500,'class="mono"')
     body += text(x,109 if mobile else 132,'Sertan Özcan',43 if mobile else 58,'text',600,'letter-spacing="-1.5"')
     body += text(x,158 if mobile else 193,'Full-stack developer.',35 if mobile else 43,'text',600,'letter-spacing="-1.5"')
-    body += text(x,204 if mobile else 246,'Mobile apps. Web experiences. Solid backends.',16 if mobile else 18,'muted')
+    body += text(x,204 if mobile else 246,'Web applications. Backend services. ERP.',16 if mobile else 18,'muted')
     body += text(x,238 if mobile else 324,'SERTANOZCAN.DEV  /  TÜRKİYE',11,'muted',500,'class="mono"')
     body += illustration(88,274,.94) if mobile else illustration(619,70,.94)
     body += '<g class="breathe"><path d="M-40 365 C220 240 320 500 620 350 S900 180 1050 320" fill="none" stroke="url(#thread)" stroke-width="2" opacity=".5"/></g>'
@@ -99,7 +100,7 @@ for mobile in (False, True):
     w,h = (480,468) if mobile else (960,260)
     body = f'<ellipse cx="{w}" cy="0" rx="440" ry="290" fill="url(#cool)"/>'
     body += text(32,44,'ONE PRODUCT. EVERY LAYER.',12,'lilac',500,'class="mono"')
-    rows = [('01','Mobile','React Native · Expo','NativeWind · EAS Build','amber'),('02','Web','React · Next.js · TypeScript','Tailwind CSS · WordPress','blue'),('03','Backend','NestJS · Spring Boot','Prisma · PostgreSQL · Docker','green')]
+    rows = [('01','Web','Next.js · React · TypeScript','CMS · Responsive interfaces','amber'),('02','Backend','Node.js · NestJS · Python','REST API · PostgreSQL','blue'),('03','ERP','Odoo · QWeb · Integrations','Automation · Docker','green')]
     for i,(n,title,a,b,c) in enumerate(rows):
         x,y = (32,94+i*130) if mobile else (32+i*310,105)
         body += text(x,y,n,12,c,500,'class="mono"')
@@ -107,7 +108,7 @@ for mobile in (False, True):
         body += text(x,y+39,a,16,'muted') + text(x,y+67,b,16,'muted')
         if i<2:
             body += f'<path d="M32 {y+95} H448" stroke="{COLORS["line"]}"/>' if mobile else f'<path d="M{x+287} 84 V212" stroke="{COLORS["line"]}"/>'
-    svg('layers-mobile.svg' if mobile else 'layers.svg',w,h,'Mobile, web and backend toolbox',body)
+    svg('layers-mobile.svg' if mobile else 'layers.svg',w,h,'Web applications, backend services and ERP integrations',body)
 svg('closing.svg',960,120,'Let’s build something that works beautifully.',f'<ellipse cx="800" cy="80" rx="500" ry="260" fill="url(#warm)"/>'+text(40,54,'Thoughtful interfaces.',28,'text',500)+text(40,89,'Dependable systems.',23,'amber',400)+'<path d="M735 84 C785 84 785 37 842 37 H902 M888 23 L902 37 L888 51" fill="none" stroke="url(#thread)" stroke-width="2"/>')
 # Social link artwork: 24px icon grid, self-contained image links in README.
 for name,label,accent in [('portfolio','Portfolio','amber'),('linkedin','LinkedIn','blue'),('github','GitHub','lilac'),('mail','Email','green')]:
@@ -119,7 +120,7 @@ for name,label,accent in [('portfolio','Portfolio','amber'),('linkedin','LinkedI
     body=mark+text(60,39,label,20,'text',500)+f'<path d="M170 39l12-12m-10 0h10v10" fill="none" stroke="{COLORS[accent]}" stroke-width="2"/>'
     svg(f'link-{name}.svg',210,64,label,body)
 
-brands=[('typescript','TypeScript'),('react','React'),('nextjs','Next.js'),('nestjs','NestJS'),('spring','Spring'),('java','Java'),('kotlin','Kotlin'),('python','Python'),('go','Go'),('postgresql','PostgreSQL'),('docker','Docker'),('git','Git'),('wordpress','WordPress'),('firebase','Firebase'),('tailwindcss','Tailwind'),('prisma','Prisma')]
+brands=[('typescript','TypeScript'),('react','React'),('nextjs','Next.js'),('nestjs','NestJS'),('nodejs','Node.js'),('java','Java'),('express','Express'),('python','Python'),('mysql','MySQL'),('postgresql','PostgreSQL'),('docker','Docker'),('git','Git'),('wordpress','WordPress'),('linux','Linux'),('tailwindcss','Tailwind'),('prisma','Prisma')]
 for mobile in (False,True):
     w,h=(480,568) if mobile else (960,328)
     body=f'<ellipse cx="{w}" cy="0" rx="440" ry="290" fill="url(#warm)"/>'+text(30,44,'THE TOOLS BEHIND THE BUILD',12,'amber',500,'class="mono"')
@@ -127,6 +128,10 @@ for mobile in (False,True):
     for i,(name,label) in enumerate(brands):
         x,y=30+(i%columns)*116,76+(i//columns)*120
         body+=f'<rect x="{x+16}" y="{y}" width="62" height="62" rx="17" fill="{COLORS["text"]}"/>'+icon(name,x+29,y+13,36)+text(x+47,y+86,label,13,'muted',500,'text-anchor="middle"')
-    svg('toolbox-mobile.svg' if mobile else 'toolbox.svg',w,h,'Technology toolbox including Python, React, TypeScript, Kotlin and Docker',body)
+    svg('toolbox-mobile.svg' if mobile else 'toolbox.svg',w,h,'Technology toolbox for web, backend and ERP development',body)
 
-print('Generated 11 profile SVG assets.')
+# Semantic headings embed these images; paragraphs remain native selectable text.
+for name,label,color in [('intro','Web, backend & ERP.','amber'),('toolbox','My toolbox','blue'),('activity','On GitHub','lilac'),('contributions','Contributions, with a twist','green')]:
+    body=f'<rect x="0" y="12" width="4" height="38" rx="2" fill="{COLORS[color]}"/>'+text(20,43,label,30 if name=='contributions' else 34,'text',600,'letter-spacing="-.6"')
+    svg(f'heading-{name}.svg',480,64,label,body)
+print('Generated 15 profile SVG assets.')

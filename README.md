@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Sertan Özcan — full-stack developer. Mobile apps, web experiences and solid backends. Portfolio: sertanozcan.dev." />
+  <img src="assets/hero.svg" width="100%" alt="Sertan Özcan — full-stack developer. Web applications, backend services and ERP integrations. Portfolio: sertanozcan.dev." />
 </picture>
 
 <br />
@@ -14,11 +14,11 @@
 
 <p align="center"><img src="assets/avatar.png" width="88" alt="Sertan Özcan's GitHub profile picture" /></p>
 
-# Building the whole product.
+<h1><img src="assets/heading-intro.svg" width="480" alt="Web, backend & ERP." /></h1>
 
-I'm **Sertan Özcan**, a full-stack developer based in Türkiye. I build mobile applications with **React Native & Expo**, web interfaces with **React & Next.js**, and backend systems with **NestJS & Spring Boot**.
+I'm **Sertan Özcan**, a full-stack developer based in İstanbul, Türkiye. I develop web applications and backend services with **Next.js, React, Node.js and NestJS**, and build **Odoo ERP integrations** with **Python and QWeb**.
 
-I care about how those layers connect: clear interfaces, maintainable architecture, and a product that works as a whole.
+My work spans corporate websites, CMS and management interfaces, REST APIs, third-party integrations, and automation. I take an active role from analysis and development through integration and deployment, working with **PostgreSQL, Docker and Git**.
 
 **Find my work at [sertanozcan.dev ↗](https://sertanozcan.dev)**
 
@@ -26,17 +26,17 @@ I care about how those layers connect: clear interfaces, maintainable architectu
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/layers-mobile.svg" />
-  <img src="assets/layers.svg" width="100%" alt="Mobile: React Native, Expo, NativeWind, EAS Build. Web: React, Next.js, TypeScript, Tailwind CSS, WordPress. Backend: NestJS, Spring Boot, Prisma, PostgreSQL, Docker." />
+  <img src="assets/layers.svg" width="100%" alt="Web: Next.js, React, TypeScript, CMS and responsive interfaces. Backend: Node.js, NestJS, Python, REST API and PostgreSQL. ERP: Odoo, QWeb, integrations, automation and Docker." />
 </picture>
 
-## My toolbox
+<h2><img src="assets/heading-toolbox.svg" width="480" alt="My toolbox" /></h2>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/toolbox-mobile.svg" />
-  <img src="assets/toolbox.svg" width="100%" alt="TypeScript, React, Next.js, NestJS, Spring, Java, Kotlin, Python, Go, PostgreSQL, Docker, Git, WordPress, Firebase, Tailwind CSS and Prisma." />
+  <img src="assets/toolbox.svg" width="100%" alt="TypeScript, React, Next.js, NestJS, Node.js, Java, Express, Python, MySQL, PostgreSQL, Docker, Git, WordPress, Linux, Tailwind CSS and Prisma." />
 </picture>
 
-## A little activity, a little play
+<h2><img src="assets/heading-activity.svg" width="480" alt="On GitHub" /></h2>
 
 Public GitHub numbers, refreshed daily with Python and GitHub Actions.
 
@@ -45,7 +45,7 @@ Public GitHub numbers, refreshed daily with Python and GitHub Actions.
   <img src="https://github.com/sertanozcnn/sertanozcnn/raw/refs/heads/output/activity.svg" width="100%" alt="Public repository, follower and repository-star counts, with an update timestamp. View my GitHub profile for current activity." />
 </picture>
 
-### Contributions, with a twist
+<h3><img src="assets/heading-contributions.svg" width="480" alt="Contributions, with a twist" /></h3>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://github.com/sertanozcnn/sertanozcnn/raw/refs/heads/output/github-snake-dark-static.svg" />
