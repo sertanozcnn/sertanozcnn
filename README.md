@@ -50,17 +50,17 @@ Different layers, different tools. A selection of my public work:
 Public GitHub numbers, refreshed daily with Python and GitHub Actions.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/activity-mobile.svg" />
-  <img src="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/activity.svg" width="100%" alt="Public repository, follower and repository-star counts, with an update timestamp. View my GitHub profile for current activity." />
+  <source media="(max-width: 600px)" srcset="https://github.com/sertanozcnn/sertanozcnn/raw/refs/heads/output/activity-mobile.svg" />
+  <img src="https://github.com/sertanozcnn/sertanozcnn/raw/refs/heads/output/activity.svg" width="100%" alt="Public repository, follower and repository-star counts, with an update timestamp. View my GitHub profile for current activity." />
 </picture>
 
 ### Contributions, with a twist
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake-dark-static.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake-static.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/sertanozcnn/sertanozcnn/output/github-snake.svg" width="100%" alt="A snake travels through my GitHub contribution grid. A static version is shown when reduced motion is preferred." />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://github.com/sertanozcnn/sertanozcnn/raw/refs/heads/output/github-snake-dark-static.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/sertanozcnn/sertanozcnn/raw/refs/heads/output/github-snake-static.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/sertanozcnn/sertanozcnn/raw/refs/heads/output/github-snake-dark.svg" />
+  <img src="https://github.com/sertanozcnn/sertanozcnn/raw/refs/heads/output/github-snake.svg" width="100%" alt="A snake travels through my GitHub contribution grid. A static version is shown when reduced motion is preferred." />
 </picture>
 
 [View contribution activity ↗](https://github.com/sertanozcnn?tab=overview)
