@@ -109,7 +109,7 @@ for mobile in (False, True):
     svg('layers-mobile.svg' if mobile else 'layers.svg',w,h,'Mobile, web and backend toolbox',body)
 svg('closing.svg',960,120,'Let’s build something that works beautifully.',f'<ellipse cx="800" cy="80" rx="500" ry="260" fill="url(#warm)"/>'+text(40,54,'Thoughtful interfaces.',28,'text',500)+text(40,89,'Dependable systems.',23,'amber',400)+'<path d="M735 84 C785 84 785 37 842 37 H902 M888 23 L902 37 L888 51" fill="none" stroke="url(#thread)" stroke-width="2"/>')
 # Social link artwork: 24px icon grid, self-contained image links in README.
-for name,label,accent in [('linkedin','LinkedIn','blue'),('github','GitHub','lilac'),('mail','Email','green')]:
+for name,label,accent in [('portfolio','Portfolio','amber'),('linkedin','LinkedIn','blue'),('github','GitHub','lilac'),('mail','Email','green')]:
     if name in ['github','linkedin']:
         mark=f'<rect x="17" y="17" width="30" height="30" rx="7" fill="{COLORS["text"]}"/>'+icon(name,21,21,22)
     else:
@@ -117,10 +117,6 @@ for name,label,accent in [('linkedin','LinkedIn','blue'),('github','GitHub','lil
         mark=f'<g transform="translate(20 20)" fill="none" stroke="{COLORS[accent]}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{shape}</g>'
     body=mark+text(60,39,label,20,'text',500)+f'<path d="M170 39l12-12m-10 0h10v10" fill="none" stroke="{COLORS[accent]}" stroke-width="2"/>'
     svg(f'link-{name}.svg',210,64,label,body)
-
-# Prominent portfolio destination; one image link above the social row.
-body = f'<ellipse cx="520" cy="30" rx="430" ry="220" fill="url(#warm)"/><circle cx="49" cy="50" r="17" fill="none" stroke="{COLORS["amber"]}" stroke-width="1.8"/><ellipse cx="49" cy="50" rx="7" ry="17" fill="none" stroke="{COLORS["amber"]}" stroke-width="1.8"/><path d="M32 50H66" stroke="{COLORS["amber"]}" stroke-width="1.8"/>' + text(92,35,'PORTFOLIO',11,'amber',500,'class="mono"') + text(90,73,'sertanozcan.dev',35,'text',600,'letter-spacing="-.7"') + f'<path d="M574 64l23-23m-20 0h20v20" fill="none" stroke="{COLORS["amber"]}" stroke-width="2.5"/>'
-svg('link-portfolio.svg',640,100,'Portfolio — sertanozcan.dev',body)
 
 brands=[('typescript','TypeScript'),('react','React'),('nextjs','Next.js'),('nestjs','NestJS'),('spring','Spring'),('java','Java'),('kotlin','Kotlin'),('python','Python'),('go','Go'),('postgresql','PostgreSQL'),('docker','Docker'),('git','Git'),('wordpress','WordPress'),('firebase','Firebase'),('tailwindcss','Tailwind'),('prisma','Prisma')]
 for mobile in (False,True):

@@ -4,10 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://sertanozcan.dev"><img src="assets/link-portfolio.svg" width="640" alt="Portfolio — sertanozcan.dev" /></a>
-</p>
-
-<p align="center">
+  <a href="https://sertanozcan.dev"><img src="assets/link-portfolio.svg" width="180" alt="Portfolio — sertanozcan.dev" /></a>
   <a href="https://www.linkedin.com/in/sertanozcnn"><img src="assets/link-linkedin.svg" width="180" alt="Connect on LinkedIn" /></a>
   <a href="https://github.com/sertanozcnn?tab=repositories"><img src="assets/link-github.svg" width="180" alt="Explore my GitHub repositories" /></a>
   <a href="mailto:sertanozcan.tr@gmail.com"><img src="assets/link-mail.svg" width="180" alt="Send me an email" /></a>
