@@ -25,7 +25,9 @@ def icon(name, x, y, size=32):
         data = data.replace(f'id="{ident}"', f'id="{name}-{ident}"').replace(f'#{ident})', f'#{name}-{ident})').replace(f'href="#{ident}"', f'href="#{name}-{ident}"')
     return data
 
-def svg(name, w, h, title, body):
+def svg(name, w, h, title, body, framed=True):
+    background = f'<rect width="{w}" height="{h}" fill="{COLORS["bg"]}"/>' if framed else ''
+    border = f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="23.5" fill="none" stroke="{COLORS["line"]}"/>' if framed else ''
     content = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">
 <title id="title">{escape(title)}</title>
 <desc id="desc">Original profile artwork for Sertan Özcan. Decorative motion stops when reduced motion is preferred.</desc>
@@ -47,10 +49,10 @@ def svg(name, w, h, title, body):
   @media (prefers-reduced-motion: reduce) {{ .float, .signal, .breathe {{ animation: none; }} }}
 </style>
 <g clip-path="url(#frame)">
-<rect width="{w}" height="{h}" fill="{COLORS['bg']}"/>
+{background}
 {body}
 </g>
-<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="23.5" fill="none" stroke="{COLORS['line']}"/>
+{border}
 </svg>
 '''
     (ASSETS / name).write_text(outline_svg(content))
@@ -86,7 +88,7 @@ for mobile in (False, True):
     body += text(x,47 if mobile else 51,'SERTAN ÖZCAN / DEVELOPER',12,'amber',500,'class="mono"')
     body += text(x,109 if mobile else 132,'Sertan Özcan',43 if mobile else 58,'text',600,'letter-spacing="-1.5"')
     body += text(x,158 if mobile else 193,'Full-stack developer.',35 if mobile else 43,'text',600,'letter-spacing="-1.5"')
-    body += text(x,204 if mobile else 246,'Web applications. Backend services. ERP.',16 if mobile else 18,'muted')
+    body += text(x,204 if mobile else 246,'Software. Integrations. AI & automation.',16 if mobile else 18,'muted')
     body += text(x,238 if mobile else 324,'SERTANOZCAN.DEV  /  TÜRKİYE',11,'muted',500,'class="mono"')
     body += illustration(88,274,.94) if mobile else illustration(619,70,.94)
     body += '<g class="breathe"><path d="M-40 365 C220 240 320 500 620 350 S900 180 1050 320" fill="none" stroke="url(#thread)" stroke-width="2" opacity=".5"/></g>'
@@ -104,7 +106,7 @@ for mobile in (False, True):
     for i,(n,title,a,b,c) in enumerate(rows):
         x,y = (32,94+i*130) if mobile else (32+i*310,105)
         body += text(x,y,n,12,c,500,'class="mono"')
-        body += text(x+38,y+2,title,25,'text',500)
+        body += text(x+38,y+2,title,25,'text',600)
         body += text(x,y+39,a,16,'muted') + text(x,y+67,b,16,'muted')
         if i<2:
             body += f'<path d="M32 {y+95} H448" stroke="{COLORS["line"]}"/>' if mobile else f'<path d="M{x+287} 84 V212" stroke="{COLORS["line"]}"/>'
@@ -130,8 +132,8 @@ for mobile in (False,True):
         body+=f'<rect x="{x+16}" y="{y}" width="62" height="62" rx="17" fill="{COLORS["text"]}"/>'+icon(name,x+29,y+13,36)+text(x+47,y+86,label,13,'muted',500,'text-anchor="middle"')
     svg('toolbox-mobile.svg' if mobile else 'toolbox.svg',w,h,'Technology toolbox for web, backend and ERP development',body)
 
-# Semantic headings embed these images; paragraphs remain native selectable text.
-for name,label,color in [('intro','Web, backend & ERP.','amber'),('toolbox','My toolbox','blue'),('activity','On GitHub','lilac'),('contributions','Contributions, with a twist','green')]:
-    body=f'<rect x="0" y="12" width="4" height="38" rx="2" fill="{COLORS[color]}"/>'+text(20,43,label,30 if name=='contributions' else 34,'text',600,'letter-spacing="-.6"')
-    svg(f'heading-{name}.svg',480,64,label,body)
+# Compact transparent headings: Schibsted 600, tight tracking, no frame or accent bar.
+for name,label in [('intro','Software, connected.'),('toolbox','My toolbox'),('activity','On GitHub'),('contributions','Contributions, with a twist')]:
+    body=text(0,29,label,24 if name=='contributions' else 27,'text',600,'letter-spacing="-1"')
+    svg(f'heading-{name}.svg',360,40,label,body,framed=False)
 print('Generated 15 profile SVG assets.')

@@ -54,3 +54,9 @@ The biography now follows the owner-supplied CV: web applications, backend servi
 Four Schibsted Grotesk SVG heading images live inside native H1/H2/H3 elements with descriptive alternatives. Body paragraphs remain native, selectable text. No CV PDF, references, personal phone numbers or employment dates were copied into the repository. Only the requested professional summary informed public copy.
 
 Generation now produces 15 original SVGs. XML and GitHub Markdown rendering passed; desktop and narrow preview were inspected without horizontal overflow. The narrow viewport still reports 520px for a 390px request, so true 390px device testing remains unverified.
+
+## Compact, borderless headings
+
+The owner requested Varpex-style typography. Live custom-software and AI automation pages were inspected: Schibsted Grotesk 600, tight tracking and unframed headings. Profile headings now use transparent 360×40 canvases, 27px text (24px for the longer contribution heading), -1px tracking, and no visible rectangles, border or left accent. H1/H2/H3 semantics remain. Web / Backend / ERP labels in the product-layer panel use weight 600 instead of 500.
+
+The introduction is now titled “Software, connected.” and mentions AI-assisted content generation and product-data automation, consistent with the owner's CV project description. Hero copy uses software, integrations, AI and automation. This is positioning and copy, not a claim of training models or operating an unverified agent platform.
